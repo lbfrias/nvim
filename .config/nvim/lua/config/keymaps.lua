@@ -121,6 +121,7 @@ keymap.set("n", "<C-h>", "<C-w>h", { desc = "Move to left window" })
 keymap.set("n", "<C-j>", "<C-w>j", { desc = "Move to down window" })
 keymap.set("n", "<C-k>", "<C-w>k", { desc = "Move to up window" })
 keymap.set("n", "<C-l>", "<C-w>l", { desc = "Move to right window" })
+keymap.set("t", "<C-q>", "<C-\\><C-n>", { desc = "Exit to normal mode" })
 
 -- Window resizing
 keymap.set("n", "<M-=>", "<cmd>resize +2<cr>", { desc = "Increase window height" })
